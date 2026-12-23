@@ -13,7 +13,7 @@ Quem vende por aplicativo de delivery não fica com o contato nem com o históri
 ## A solução
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Pedido com QR único] --> B[Cliente se identifica pelo WhatsApp]
     B --> C[Joga e ganha um prêmio]
     C --> D[Volta para usar o cupom]
